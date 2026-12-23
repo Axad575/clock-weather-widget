@@ -47,3 +47,7 @@
 ## ⚙️ Требования
 
 Windows 10 или 11 и встроенный Windows PowerShell 5.1. Проверено на Windows 11.
+
+## 📄 Лицензия
+
+[MIT](LICENSE)
